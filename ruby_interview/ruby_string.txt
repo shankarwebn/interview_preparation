@@ -1,13 +1,30 @@
 1: in = i love india i love india
    if words are repeated say yes if no say no
-   
-op = gets
-words = op.split()
-if words.uniq.length!= words.length
-    puts "yes"
-end    
+     
 
-Reverse string
+input = "i love india i love india"
+
+words = input.split
+count = words.tally
+
+if count.values.any? { |n| n > 1 }
+  puts "Yes"
+else
+  puts "No"
+end
+
+input = "i love india i love india"
+words = input.split
+
+
+if words.length != words.uniq.length
+  puts "Yes"
+else
+  puts "No"
+end
+
+
+#### Reverse string
 
 str = "hello"
 reversed = ""
